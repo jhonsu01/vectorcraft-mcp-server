@@ -88,7 +88,7 @@ Les coordonnées sont des **points depuis le coin supérieur gauche du plan de t
 
 ## Prérequis
 
-- **VectorCraft** avec `vectorcraft-cli` (testé avec **0.7.0**) ; voir [Plateformes](#plateformes)
+- **VectorCraft** avec `vectorcraft-cli` (testé avec **0.25.2**) ; voir [Plateformes](#plateformes)
 - Node.js ≥ 20 (fourni avec Claude Desktop pour les installations `.mcpb`)
 
 ## Installation
@@ -163,7 +163,7 @@ npm run pack:codex  # zip de plugin pour Codex
 Test Linux dans Docker (décompressez d'abord `vectorcraft-<version>-linux-x86_64.tar.gz`) :
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/chemin/vers/vectorcraft-0.7.0-linux-x86_64:/opt/vectorcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/chemin/vers/vectorcraft-0.25.2-linux-x86_64:/opt/vectorcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Licence

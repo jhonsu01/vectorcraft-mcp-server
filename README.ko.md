@@ -88,7 +88,7 @@
 
 ## 요구 사항
 
-- `vectorcraft-cli`가 포함된 **VectorCraft**(**0.7.0**에서 검증), [지원 플랫폼](#지원-플랫폼) 참고
+- `vectorcraft-cli`가 포함된 **VectorCraft**(**0.25.2**에서 검증), [지원 플랫폼](#지원-플랫폼) 참고
 - Node.js 20 이상(`.mcpb`로 설치하면 Claude Desktop에 포함)
 
 ## 설치
@@ -163,7 +163,7 @@ npm run pack:codex  # Codex 플러그인 zip
 Docker에서 Linux 검증(먼저 `vectorcraft-<버전>-linux-x86_64.tar.gz`를 풀어 두세요):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/vectorcraft-0.7.0-linux-x86_64:/opt/vectorcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/vectorcraft-0.25.2-linux-x86_64:/opt/vectorcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## 라이선스

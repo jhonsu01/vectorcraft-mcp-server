@@ -88,7 +88,7 @@
 
 ## Требования
 
-- **VectorCraft** с `vectorcraft-cli` (проверено на **0.7.0**); см. [Платформы](#платформы)
+- **VectorCraft** с `vectorcraft-cli` (проверено на **0.25.2**); см. [Платформы](#платформы)
 - Node.js ≥ 20 (входит в Claude Desktop при установке `.mcpb`)
 
 ## Установка
@@ -163,7 +163,7 @@ npm run pack:codex  # zip-плагин для Codex
 Проверка Linux в Docker (сначала распакуйте `vectorcraft-<версия>-linux-x86_64.tar.gz`):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/путь/к/vectorcraft-0.7.0-linux-x86_64:/opt/vectorcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/путь/к/vectorcraft-0.25.2-linux-x86_64:/opt/vectorcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Лицензия
