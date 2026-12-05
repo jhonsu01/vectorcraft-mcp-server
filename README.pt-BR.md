@@ -28,7 +28,7 @@ Irmão do [filmcraft-mcp-server](https://github.com/jhonsu01/filmcraft-mcp-serve
 
 | Sistema | Pacote do VectorCraft a instalar | Onde o servidor o encontra (sem configurar) | Status |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI ou zip portátil | `C:\Program Files\VectorCraft`, `%LOCALAPPDATA%\Programs\VectorCraft`, `PATH` | ✅ Verificado (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI ou zip portátil | `C:\Program Files\VectorCraft`, `C:\Program Files\ArtCraft\VectorCraft`, `%LOCALAPPDATA%\Programs\VectorCraft`, `PATH` | ✅ Verificado (Windows 11) |
 | **Linux** (x86_64, aarch64, glibc ≥ 2.35) | `.deb`, `.rpm` ou `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/vectorcraft/bin`, `~/.local/bin`, `PATH` | ✅ Verificado (Debian 12, sem interface) |
 | **macOS** 11+ (Apple silicon e Intel) | `.dmg` (o app) **mais** `vectorcraft-cli-<versão>-macos-universal.zip` | `/Applications/VectorCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Suportado, ainda não testado em um Mac |
 

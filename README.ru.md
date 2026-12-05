@@ -28,7 +28,7 @@
 
 | Система | Какой пакет VectorCraft установить | Где сервер его находит (без настройки) | Статус |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI или портативный zip | `C:\Program Files\VectorCraft`, `%LOCALAPPDATA%\Programs\VectorCraft`, `PATH` | ✅ Проверено (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI или портативный zip | `C:\Program Files\VectorCraft`, `C:\Program Files\ArtCraft\VectorCraft`, `%LOCALAPPDATA%\Programs\VectorCraft`, `PATH` | ✅ Проверено (Windows 11) |
 | **Linux** (x86_64, aarch64, glibc ≥ 2.35) | `.deb`, `.rpm` или `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/vectorcraft/bin`, `~/.local/bin`, `PATH` | ✅ Проверено (Debian 12, без графики) |
 | **macOS** 11+ (Apple silicon и Intel) | `.dmg` (приложение) **и** `vectorcraft-cli-<версия>-macos-universal.zip` | `/Applications/VectorCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Поддерживается, на Mac ещё не проверено |
 

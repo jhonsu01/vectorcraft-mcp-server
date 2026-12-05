@@ -28,7 +28,7 @@
 
 | OS | インストールする VectorCraft パッケージ | サーバーが自動で探す場所（設定不要） | 状況 |
 | --- | --- | --- | --- |
-| **Windows** 10/11（x64、x86、arm64） | MSI またはポータブル zip | `C:\Program Files\VectorCraft`、`%LOCALAPPDATA%\Programs\VectorCraft`、`PATH` | ✅ 検証済み（Windows 11） |
+| **Windows** 10/11（x64、x86、arm64） | MSI またはポータブル zip | `C:\Program Files\VectorCraft`、`C:\Program Files\ArtCraft\VectorCraft`、`%LOCALAPPDATA%\Programs\VectorCraft`、`PATH` | ✅ 検証済み（Windows 11） |
 | **Linux**（x86_64、aarch64、glibc ≥ 2.35） | `.deb`、`.rpm` または `.tar.gz` | `/usr/bin`、`/usr/local/bin`、`/opt/vectorcraft/bin`、`~/.local/bin`、`PATH` | ✅ 検証済み（Debian 12、画面なし） |
 | **macOS** 11 以降（Apple シリコン・Intel） | `.dmg`（アプリ）**と** `vectorcraft-cli-<バージョン>-macos-universal.zip` | `/Applications/VectorCraft.app`、`/usr/local/bin`、`/opt/homebrew/bin`、`~/.local/bin`、`~/bin`、`PATH` | 🟡 対応済み、Mac 実機では未検証 |
 
